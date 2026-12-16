@@ -1,0 +1,3 @@
+# SHA-256 of the exact input files used in the study (verified against the frozen input bindings)
+cb19996755c93c0a8d6527f59da4701c80aef65eff854906546dce286249813c  HRDataset_v14.csv  (311 rows x 36 columns)
+a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659  WA_Fn-UseC_-HR-Employee-Attrition.csv  (1,470 rows x 35 columns)

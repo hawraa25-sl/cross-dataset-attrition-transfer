@@ -1,0 +1,22 @@
+# Never commit data or model files
+data/raw/
+*.csv
+*.csv.gz
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.cbm
+*.npz
+*.npy
+*.zip
+# Colab / Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+# ...except the repository file list
+!REPOSITORY_MANIFEST.csv

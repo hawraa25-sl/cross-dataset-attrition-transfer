@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Code for: When Internal Performance Does Not Transfer: A Governed Cross-Domain Study of Employee Attrition Models"
+type: software
+license: MIT
+authors:
+  - family-names: Sleiman
+    given-names: Hawraa Salim
+    affiliation: "Faculty of Economic Sciences and Business Administration, Lebanese University, Branch 1, Lebanon"
+    orcid: "https://orcid.org/0009-0004-1941-4032"
+  - family-names: ElMoussaoui
+    given-names: Ali Ahmad
+    affiliation: "Faculty of Economic Sciences and Business Administration, Lebanese University, Branch 1, Lebanon"
+    orcid: "https://orcid.org/0000-0003-0343-8721"
+version: "1.0.0"
+date-released: "2026-12-31"
+keywords: [employee attrition, people analytics, external validation, dataset shift, explainability, SHAP]
