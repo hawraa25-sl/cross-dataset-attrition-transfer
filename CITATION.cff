@@ -13,5 +13,5 @@ authors:
     affiliation: "Faculty of Economic Sciences and Business Administration, Lebanese University, Branch 1, Lebanon"
     orcid: "https://orcid.org/0000-0003-0343-8721"
 version: "1.0.0"
-date-released: "2026-12-31"
+date-released: "2026-12-21"
 keywords: [employee attrition, people analytics, external validation, dataset shift, explainability, SHAP]
