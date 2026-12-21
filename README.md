@@ -40,7 +40,7 @@ All reported numbers come from frozen outputs (freeze `FINAL_FREEZE_FAST_2026121
 
 ## License and citation
 
-Code: MIT License (see `LICENSE`). If you use this code, please cite the article and the archived software (Zenodo DOI to be added on release); see `CITATION.cff`.
+Code: MIT License (see `LICENSE`). If you use this code, please cite the article and the archived software (Zenodo:https://doi.org/10.5281/zenodo.25495958); see `CITATION.cff`.
 
 ## Contact
 
